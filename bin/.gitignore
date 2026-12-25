@@ -1,0 +1,3 @@
+# Build outputs; the directory itself is kept (the Makefile writes here)
+*
+!.gitignore

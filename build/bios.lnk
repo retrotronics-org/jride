@@ -1,0 +1,11 @@
+# Option ROM, linked for C000h
+option quiet
+
+format raw bin
+option start=_entry
+option offset=0xc0000
+option fillchar=0x00
+option nodefaultlibs
+order clname CODE segaddr=0xc000 offset=0 segment _TEXT
+
+disable 1014
